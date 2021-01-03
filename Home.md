@@ -2,13 +2,14 @@ Der Einsatz des Microcomputers Raspberry in der primären und sekundären Bildun
 
 Alle Rechte liegen bei ihren Urhebern und Lizenzinhabern.
 
-Englischsprachige Anleitung: https://github.com/m-r-s/hearingaid-prototype/wiki/Instructions
+Englischsprachige Anleitung, Informationen, Lizenz-und Urheberrechte: https://github.com/m-r-s/hearingaid-prototype/wiki/Instructions
 
 
 1.	Einrichtung Software Raspberry 3 B (SSH und wireless Funktion) Installationsroutine folgen, Angaben eingeben, über Putty mit Windows 10
         verbinden
 
-2.	Mit dem Programm Nano die config-Datei bearbeiten (nachdem alle anderen Verfahren auf Grund von Rechte-Problemen gescheitert sind).
+2.	Mit dem Programm Nano (ansprechbar auch über Putty) die config-Datei bearbeiten (nachdem alle anderen Verfahren auf Grund von Rechte-
+        Problemen gescheitert sind).
         Befehl: sudo nano /boot/config.txt 
 Siehe: https://www.raspberry-pi-geek.de/ausgaben/rpg/2018/06/einfuehrung-in-den-texteditor-nano/
         frequency-scaling durch Hinzufügen am Ende mit force_turbo=1
